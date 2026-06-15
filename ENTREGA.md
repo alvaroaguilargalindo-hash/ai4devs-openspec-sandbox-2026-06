@@ -1,3 +1,5 @@
+
+## Tarea 1
 *Micro-tarea:* Parser sencillo de CSV
 
 *Pilar 1 — Herramienta:* Cursor
@@ -29,3 +31,12 @@ Genera un nuevo archivo llamado processed.csv con los datos modificados.
 *Resultado:* ¿Funcionó a la primera o tuviste que iterar?
  
  Una mejora sería crear un archivo copia del original, le diría que comprobara que no se ha modificado el original y que los datos del procesado están correctos. Por seguridad
+
+
+
+
+
+## OBSERVACIONES
+- Los nombres de las carpetas en cursor y claude no parecen las mismas.
+- Tampoco parecen los mismos formatos.
+- Es posible tener más de un tipo de herramienta en activo.

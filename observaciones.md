@@ -1,3 +1,0 @@
-- Los nombres de las carpetas en cursor y claude no parecen las mismas.
-- Tampoco parecen los mismos formatos.
-- Es posible tener más de un tipo de herramienta en activo.
