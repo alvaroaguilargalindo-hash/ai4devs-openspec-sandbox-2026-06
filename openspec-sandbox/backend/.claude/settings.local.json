@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Read(//usr/bin/**)",
+      "Bash(brew list *)",
+      "Bash(node ace *)",
+      "Bash(curl -s http://localhost:3333)",
+      "Bash(jobs)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3333)",
+      "Bash(npm run *)",
+      "Bash(node -e \"import\\('@poppinss/ts-exec'\\).then\\(\\(\\) => console.log\\('OK'\\)\\).catch\\(e => console.log\\('ERR:', e.message\\)\\)\")",
+      "Bash(node --import @poppinss/ts-exec ace.js serve --hmr)",
+      "Bash(/opt/homebrew/opt/node@20/bin/node *)",
+      "Bash(/opt/homebrew/opt/node@22/bin/node --version)",
+      "Bash(/opt/homebrew/opt/node@21/bin/node --version)",
+      "Read(//opt/homebrew/Cellar/node/23.3.0/bin/**)",
+      "Bash(node -e ' *)",
+      "Bash(pkill -f \"node ace serve\")",
+      "Bash(NODE_OPTIONS=\"--experimental-transform-types\" npm run dev)",
+      "Bash(mkdir -p \"/Users/aaguilar/Documents/PROYECTOS/MASTER-IA/LECCION 2/ai4devs-openspec-sandbox-2026-06/openspec/specs/user-registration\")",
+      "Bash(mkdir -p \"/Users/aaguilar/Documents/PROYECTOS/MASTER-IA/LECCION 2/ai4devs-openspec-sandbox-2026-06/openspec/specs/user-authentication\")",
+      "Bash(mkdir -p \"/Users/aaguilar/Documents/PROYECTOS/MASTER-IA/LECCION 2/ai4devs-openspec-sandbox-2026-06/openspec/specs/user-profile\")"
+    ]
+  }
+}
